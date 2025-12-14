@@ -1,0 +1,12 @@
+.container{
+    padding-top: 20px;
+}
+
+.row{
+    justify-content: center;
+    }       
+
+p{
+    text-align: center;
+    color: green;
+}
